@@ -1,0 +1,8 @@
+### Our Audience
+This game is intended for casual gamers between the age of 13 and 25, whom are interested with playing a virtual reality game with their smartphone within the detective and mystery genre, going back to the days of point and click adventures.
+
+### Why are we doing this?
+We look to raise awareness about the importance of justice and it's place within the world, right now more specifically to Mexico, which is one of its in the index of the World Justice Project. As a moral compass, the phrase “whatever is right” has significance in existing law, defining that the state is the sole and supreme source of human rights. Society exists for man and woman, not the other way around. Humankind has certain rights and duties prior to the civil law, and the State is bound to respect and defend anterior law such as freedom and dignity. Legal justice does not always coincide with moral justice, and blind obligation toward law infers that the State is supreme and can do wrong. In countries in which the law inhibits the creation of new legislation that will ease a conflict, civil enactment to modify law is required. But what if the population is unaware of the law that binds them? What if the population lacks a personal critical system of the justice system that limits their actions?
+## The goal of our game
+What we pursue in our videogame game dynamic is the development of a critical system that analyzes and emits a judgement of the user’s governing laws. Within the story, the promotion of rule of law and access to justice, the combat of corruption, the promotion and enforcement of non-discriminatory laws and the strong prevention of violence and crime through protagonists that face and evaluate law through evidence. 
+
